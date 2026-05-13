@@ -1,6 +1,7 @@
 # WindosでDocker内にClaudeCode環境作成
 - ファイルのダウンロード
-##　[Dockerfile.zip](https://github.com/user-attachments/files/27690514/Dockerfile.zip)
+
+　[Dockerfile.zip](https://github.com/user-attachments/files/27690514/Dockerfile.zip)
 - 展開
 1. docker-compose.yml
 1. Dockerfile
